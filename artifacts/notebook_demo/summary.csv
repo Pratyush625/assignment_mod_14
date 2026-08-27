@@ -1,0 +1,6 @@
+method,slip_prob,alpha,gamma,epsilon_start,epsilon_decay,mean_reward,std_reward,mean_steps,success_rate
+q_learning,0.0,0.5,1.0,0.2,0.995,-12.0,0.0,13.0,1.0
+sarsa,0.0,0.5,1.0,0.2,0.995,-16.0,0.0,17.0,1.0
+expected_sarsa,0.0,0.5,1.0,0.2,0.995,-107.0,94.18476113878098,107.5,0.5
+sarsa,0.15,0.5,1.0,0.2,0.99,-49.35,34.66953883565403,40.35,0.9
+q_learning,0.15,0.5,1.0,0.2,0.99,-136.075,71.88359090241417,126.7,0.525
